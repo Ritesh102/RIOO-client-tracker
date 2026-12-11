@@ -11,7 +11,7 @@
       "brief": "2026-11-28",
       "due": "2026-12-08",
       "golive": "2026-12-12",
-      "status": "Client review",
+      "status": "Idea",
       "color": "#7ec8e3",
       "lastReminded": "2026-12-11T08:14:51.192Z"
     },
@@ -119,6 +119,57 @@
     }
   ],
   "events": [
+    {
+      "id": "e1797022225658",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:50:25.658Z"
+    },
+    {
+      "id": "e1797020394224",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:19:54.224Z"
+    },
+    {
+      "id": "e1797020040342",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:14:00.342Z"
+    },
+    {
+      "id": "e1797020040323",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:14:00.323Z"
+    },
+    {
+      "id": "e1797020035307",
+      "name": "status_changed",
+      "at": "2026-12-11T20:13:55.307Z",
+      "detail": "Ingredient reel, niacinamide → Idea"
+    },
+    {
+      "id": "e1797019918652",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:11:58.652Z"
+    },
+    {
+      "id": "e1797019918637",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:11:58.637Z"
+    },
+    {
+      "id": "e1797019651642",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:07:31.642Z"
+    },
+    {
+      "id": "e1797019557687",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:05:57.687Z"
+    },
+    {
+      "id": "e1797019557652",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T20:05:57.653Z"
+    },
     {
       "id": "e1797014346518",
       "name": "dashboard_opened",
