@@ -1,0 +1,143 @@
+{
+  "client": "Redbus Upload Calendar",
+  "month": "2026",
+  "token": "redbus-2026",
+  "posts": [
+    {
+      "id": "p1",
+      "title": "Ingredient reel, niacinamide",
+      "format": "reel",
+      "owner": "Arjun",
+      "brief": "2026-11-28",
+      "due": "2026-12-08",
+      "golive": "2026-12-12",
+      "status": "Client review",
+      "color": "#7ec8e3",
+      "lastReminded": "2026-12-11T08:14:51.192Z"
+    },
+    {
+      "id": "p2",
+      "title": "Routine reel, AM steps",
+      "format": "reel",
+      "owner": "Arjun",
+      "brief": "2026-12-01",
+      "due": "2026-12-12",
+      "golive": "2026-12-15",
+      "status": "Shoot",
+      "color": "#f4a261",
+      "lastReminded": "2026-12-11T08:14:51.192Z"
+    },
+    {
+      "id": "p3",
+      "title": "Founder Q&A reel",
+      "format": "reel",
+      "owner": "Meera",
+      "brief": "2026-12-03",
+      "due": "2026-12-18",
+      "golive": "2026-12-20",
+      "status": "Script",
+      "color": "#a8d5a2"
+    },
+    {
+      "id": "p4",
+      "title": "Before/after reel, SPF",
+      "format": "reel",
+      "owner": "Neel",
+      "brief": "2026-11-20",
+      "due": "2026-12-05",
+      "golive": "2026-12-10",
+      "status": "Live",
+      "color": "#e9a8c5"
+    },
+    {
+      "id": "p5",
+      "title": "Sale static, sets",
+      "format": "static",
+      "owner": "Meera",
+      "brief": "2026-12-02",
+      "due": "2026-12-14",
+      "golive": "2026-12-16",
+      "status": "Client review",
+      "color": "#b8a9e8"
+    },
+    {
+      "id": "p6",
+      "title": "Ingredient card, ceramides",
+      "format": "static",
+      "owner": "Neel",
+      "brief": "2026-12-04",
+      "due": "2026-12-17",
+      "golive": "2026-12-19",
+      "status": "Edit",
+      "color": "#f2d06b"
+    },
+    {
+      "id": "p7",
+      "title": "UGC static, shelfie",
+      "format": "static",
+      "owner": "Arjun",
+      "brief": "2026-12-06",
+      "due": "2026-12-20",
+      "golive": "2026-12-22",
+      "status": "Idea",
+      "color": "#82c4b8"
+    },
+    {
+      "id": "p8",
+      "title": "Offer static, free gift",
+      "format": "static",
+      "owner": "Meera",
+      "brief": "2026-11-25",
+      "due": "2026-12-09",
+      "golive": "2026-12-11",
+      "status": "Approved",
+      "color": "#f0a09a"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "r1796976891192-p2",
+      "postId": "p2",
+      "title": "Routine reel, AM steps",
+      "owner": "Arjun",
+      "due": "2026-12-12",
+      "status": "Shoot",
+      "at": "2026-12-11T08:14:51.192Z",
+      "sent": false,
+      "via": "none"
+    },
+    {
+      "id": "r1796976891192-p1",
+      "postId": "p1",
+      "title": "Ingredient reel, niacinamide",
+      "owner": "Arjun",
+      "due": "2026-12-08",
+      "status": "Client review",
+      "at": "2026-12-11T08:14:51.192Z",
+      "sent": false,
+      "via": "none"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1797001434514",
+      "name": "client_opened",
+      "at": "2026-12-11T15:03:54.514Z"
+    },
+    {
+      "id": "e1797001410389",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T15:03:30.389Z"
+    },
+    {
+      "id": "e1797001363644",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T15:02:43.644Z"
+    },
+    {
+      "id": "e1797000894139",
+      "name": "dashboard_opened",
+      "at": "2026-12-11T14:54:54.139Z"
+    }
+  ]
+}
