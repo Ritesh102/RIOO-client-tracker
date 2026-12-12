@@ -142,10 +142,30 @@
   ],
   "events": [
     {
+      "id": "e1797042873452",
+      "name": "dashboard_opened",
+      "at": "2026-12-12T02:34:33.452Z"
+    },
+    {
       "id": "e1797042160420",
       "name": "status_changed",
       "at": "2026-12-12T02:22:40.420Z",
       "detail": "Routine reel, AM steps → Edit"
+    },
+    {
+      "id": "e1797042153663",
+      "name": "dashboard_opened",
+      "at": "2026-12-12T02:22:33.663Z"
+    },
+    {
+      "id": "e1797042153650",
+      "name": "dashboard_opened",
+      "at": "2026-12-12T02:22:33.650Z"
+    },
+    {
+      "id": "e1797042129128",
+      "name": "dashboard_opened",
+      "at": "2026-12-12T02:22:09.128Z"
     },
     {
       "id": "e1797022225658",
