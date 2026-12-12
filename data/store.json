@@ -13,7 +13,7 @@
       "golive": "2026-12-12",
       "status": "Idea",
       "color": "#7ec8e3",
-      "lastReminded": "2026-12-11T08:14:51.192Z"
+      "lastReminded": "2026-12-11T20:55:36.972Z"
     },
     {
       "id": "p2",
@@ -25,7 +25,7 @@
       "golive": "2026-12-15",
       "status": "Edit",
       "color": "#f4a261",
-      "lastReminded": "2026-12-11T08:14:51.192Z"
+      "lastReminded": "2026-12-11T20:55:37.312Z"
     },
     {
       "id": "p3",
@@ -95,6 +95,28 @@
     }
   ],
   "reminders": [
+    {
+      "id": "r1797022537312-p2",
+      "postId": "p2",
+      "title": "Routine reel, AM steps",
+      "owner": "Arjun",
+      "due": "2026-12-12",
+      "status": "Shoot",
+      "at": "2026-12-11T20:55:37.312Z",
+      "sent": true,
+      "via": "slack"
+    },
+    {
+      "id": "r1797022536972-p1",
+      "postId": "p1",
+      "title": "Ingredient reel, niacinamide",
+      "owner": "Arjun",
+      "due": "2026-12-08",
+      "status": "Idea",
+      "at": "2026-12-11T20:55:36.972Z",
+      "sent": true,
+      "via": "slack"
+    },
     {
       "id": "r1796976891192-p2",
       "postId": "p2",
