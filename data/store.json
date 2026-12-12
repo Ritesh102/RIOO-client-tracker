@@ -23,7 +23,7 @@
       "brief": "2026-12-01",
       "due": "2026-12-12",
       "golive": "2026-12-15",
-      "status": "Shoot",
+      "status": "Edit",
       "color": "#f4a261",
       "lastReminded": "2026-12-11T08:14:51.192Z"
     },
@@ -119,6 +119,12 @@
     }
   ],
   "events": [
+    {
+      "id": "e1797042160420",
+      "name": "status_changed",
+      "at": "2026-12-12T02:22:40.420Z",
+      "detail": "Routine reel, AM steps → Edit"
+    },
     {
       "id": "e1797022225658",
       "name": "dashboard_opened",
